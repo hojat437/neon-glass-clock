@@ -9,7 +9,7 @@ A modern UI clock built with HTML, CSS, and JavaScript featuring:
 - Neon gradient UI
 
 ## 🔥 Demo
-Open index.html in browser
+👉 [View Demo](https://username.github.io/neon-glass-clock/)
 
 ## 🛠 Tech Stack
 - HTML5
